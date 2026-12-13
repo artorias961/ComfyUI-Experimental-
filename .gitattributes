@@ -1,0 +1,2 @@
+repo_requirements/Comfy-Desktop-Setup.exe filter=lfs diff=lfs merge=lfs -text
+output/animation_4k_60fps_30s_loop.mp4 filter=lfs diff=lfs merge=lfs -text
